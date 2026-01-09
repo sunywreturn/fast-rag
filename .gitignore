@@ -15,6 +15,10 @@ env/
 *.swp
 *.swo
 
+# Frontend
+frontend-app/node_modules/
+frontend-app/package-lock.json
+
 # 其它
 *.log
 *.tmp
